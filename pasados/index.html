@@ -1,0 +1,127 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f4f3ef"><title>Los tres tiempos del pasado</title><style>:root{color-scheme:light;--bg:#f4f3ef;--surface:#fff;--ink:#24352e;--muted:#53655c;--line:#dce1dc;--accent:#245d4b;--soft:#e9f2ed;--bad:#9d3e2e;--badbg:#fff0eb;--good:#1d6b43;--goodbg:#e6f4ea;font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);line-height:1.55}main{max-width:760px;margin:auto;padding:28px 20px 50px}header{margin-bottom:26px}.eyebrow{letter-spacing:.13em;text-transform:uppercase;font-size:.73rem;font-weight:750;color:var(--accent);margin-bottom:8px}h1,h2,h3,p{margin:0}h1{font-size:clamp(2rem,6vw,3rem);line-height:1.1;letter-spacing:-.04em}h2{font-size:clamp(1.3rem,4vw,1.9rem);line-height:1.3}p{margin-top:10px}.muted{color:var(--muted);font-size:.94rem}.panel{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,4vw,32px);box-shadow:0 10px 35px #223a2410}.stack{display:grid;gap:12px}.menu{display:grid;gap:12px}.level{display:flex;align-items:center;text-align:left;gap:14px;padding:17px;border-radius:15px;background:white;border:1px solid var(--line);color:var(--ink);width:100%;min-height:80px}.level:hover{border-color:var(--accent);background:var(--soft)}.num{font-size:.8rem;background:var(--soft);border-radius:12px;width:44px;height:44px;display:grid;place-items:center;flex:none;color:var(--accent);font-weight:750}.grow{flex:1}.level strong{display:block;font-size:1.15rem}.level small{color:var(--muted);display:block}.arrow{font-size:1.35rem;color:var(--accent)}button,input,select{font:inherit}button{cursor:pointer;touch-action:manipulation;font-weight:650}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #799e8b;outline-offset:3px}button:disabled{cursor:default;opacity:.65}.primary,.secondary{padding:12px 19px;border-radius:12px;min-height:48px}.primary{background:var(--accent);color:white;border:1px solid var(--accent)}.secondary{background:white;color:var(--accent);border:1px solid var(--line)}.progress{height:8px;border-radius:9px;background:var(--line);overflow:hidden;margin:12px 0 25px}.progress>div{height:100%;background:var(--accent);transition:width .2s}.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.q{font-size:clamp(1.2rem,4vw,1.65rem);font-weight:680;line-height:1.45;margin:0 0 20px;overflow-wrap:anywhere}.options{display:grid;gap:10px}.opt{min-height:58px;width:100%;border:1px solid var(--line);border-radius:13px;background:#fff;color:var(--ink);display:flex;align-items:center;text-align:left;padding:12px;gap:12px;font-size:1rem;overflow-wrap:anywhere}.opt:hover:not(:disabled){background:var(--soft);border-color:var(--accent)}.opt:disabled{opacity:1}.letter{border:1px solid var(--line);border-radius:8px;width:34px;height:34px;display:grid;place-items:center;flex:none;font-weight:750}.opt.right{background:var(--goodbg);border-color:var(--good);color:var(--good)}.opt.wrong{background:var(--badbg);border-color:var(--bad);color:var(--bad)}.feedback{margin-top:16px;padding:15px;border-radius:12px;background:var(--soft)}.feedback p{margin:5px 0 0}.actions{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;margin-top:20px}.actions .primary{margin-left:auto}.score{text-align:center;margin:15px 0 25px}.score strong{display:block;font-size:clamp(3rem,12vw,5rem);line-height:1;color:var(--accent);letter-spacing:-.07em}.score span{display:block;margin-top:8px}.status{border:1px solid var(--line);padding:11px 14px;border-radius:11px;margin-top:18px;font-size:.91rem;overflow-wrap:anywhere}.review{border-top:1px solid var(--line);margin-top:22px;padding-top:15px}.review details{padding:8px 0}.review li{margin:12px 0}.hidden,[hidden]{display:none!important}.formrow{display:grid;gap:8px;margin:12px 0}.formrow input,.formrow select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:white;color:var(--ink);min-height:48px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}.stat{background:var(--soft);border-radius:12px;padding:12px;overflow-wrap:anywhere}.stat strong{font-size:1.5rem;display:block}.tablewrap{overflow-x:auto;margin-top:15px}table{border-collapse:collapse;width:100%;font-size:.9rem;white-space:nowrap}td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line)}footer{margin-top:25px;font-size:.78rem;color:var(--muted)}@media(min-width:650px){.options{grid-template-columns:1fr 1fr}.opt{min-height:82px}}@media(max-width:380px){main{padding:18px 12px}.stats{grid-template-columns:1fr}.actions button{flex:1}.level{padding:12px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><main><header><div class="eyebrow">Español · A2 / B1 · Repaso</div><h1>Los tres tiempos<br>del pasado</h1><p class="muted">Tres retos independientes. A tu ritmo, una pregunta a la vez.</p></header><section id="app" class="panel" aria-live="off"></section><footer>Versión de sincronización 4 · Sin nombres ni correos electrónicos de estudiantes. Se guarda únicamente el resultado con un identificador técnico anónimo.</footer></main><script>// Format: [prompt, correct answer, 3 distractors, explanation]. Order = difficulty.
+window.QUIZ = {
+indefinido: [
+['Ayer yo ___ con mi profesora. (hablar)','hablé','habló','hablaste','hablaron','Hablar es regular: yo → hablé.'],
+['El lunes Marta ___ una ensalada. (comer)','comió','comí','comiste','comieron','Comer: tercera persona singular → comió.'],
+['El año pasado nosotros ___ en Valencia. (vivir)','vivimos','vivieron','vivisteis','viviste','Vivir: nosotros → vivimos.'],
+['¿Dónde ___ tú las llaves ayer? (dejar)','dejaste','dejé','dejó','dejasteis','Dejar: tú → dejaste.'],
+['Los chicos ___ el partido anoche. (ganar)','ganaron','ganó','ganasteis','ganamos','Ganar: ellos → ganaron.'],
+['El sábado pasado yo ___ al cine. (ir)','fui','fue','fuiste','fuimos','Ir y ser tienen las mismas formas: yo fui.'],
+['¿Qué ___ vosotros ayer por la tarde? (hacer)','hicisteis','hicieron','hizo','hicimos','Hacer: vosotros → hicisteis; el radical es hic-.'],
+['Ana no ___ venir a la fiesta. (poder)','pudo','pude','podió','pudiste','Poder: radical pud-; ella → pudo, sin tilde.'],
+['El camarero nos ___ la cuenta. (traer)','trajo','trajó','traió','traje','Traer: radical traj-; él → trajo, sin tilde.'],
+['Ayer yo ___ a las nueve. (empezar)','empecé','empezé','empezó','empecó','Empezar: z cambia a c delante de é en la primera persona singular.'],
+['Los invitados ___ muy tarde. (venir)','vinieron','venieron','vinió','vinisteis','Venir: radical vin-; ellos → vinieron.'],
+['Yo no ___ la respuesta hasta ayer. (saber)','supe','supo','sabí','supiste','Saber: radical sup-; yo → supe.'],
+['Los niños ___ ocho horas anoche. (dormir)','durmieron','dormieron','durmió','dormisteis','Dormir cambia o → u en las terceras personas del indefinido.'],
+['Mis amigos me ___ toda la verdad. (decir)','dijeron','dijieron','dijisteis','dició','Decir: radical dij-; la tercera persona plural termina en -eron, no -ieron.'],
+['¿Cuál es la frase correctamente conjugada en indefinido para yo?','Ayer busqué el móvil y lo encontré.','Ayer buscé el móvil y lo encontré.','Ayer busqué el móvil y lo encontrió.','Ayer buscó el móvil y lo encontré.','Buscar: c → qu delante de é; encontrar: yo encontré. En la última opción, buscó no concuerda con yo.']
+],
+perfecto: [
+['Hoy yo ___ mucho. (trabajar)','he trabajado','ha trabajado','has trabajado','hemos trabajado','Yo → he + participio trabajado.'],
+['Esta mañana Ana ___ una manzana. (comer)','ha comido','han comido','he comido','has comido','Ana = ella: ha + comido.'],
+['¿___ tú en Madrid alguna vez? (vivir)','Has vivido','Ha vivido','He vivido','Habéis vivido','Tú → has; vivir → vivido.'],
+['Esta semana nosotros ___ mucho. (estudiar)','hemos estudiado','habéis estudiado','han estudiado','he estudiado','Nosotros → hemos + estudiado.'],
+['Mis amigas ya ___ la cena. (preparar)','han preparado','ha preparado','hemos preparado','habéis preparado','Ellas → han + preparado.'],
+['¿Qué ___ vosotros hoy? (hacer)','habéis hecho','habéis hacido','hemos hecho','han hecho','Vosotros → habéis; hacer tiene el participio irregular hecho.'],
+['Nunca ___ esa película. (ver, yo)','he visto','he veído','he vido','ha visto','Ver → visto; yo → he.'],
+['Todavía no ___ la puerta. (abrir, nosotros)','hemos abierto','hemos abrido','han abierto','habéis abierto','Abrir → abierto; nosotros → hemos.'],
+['¿Qué te ___ tus padres? (decir)','han dicho','han decido','ha dicho','han dicido','Tus padres = ellos; decir → dicho.'],
+['¿Dónde ___ tú las llaves? (poner)','has puesto','has ponido','ha puesto','has posido','Poner → puesto; tú → has.'],
+['Mis hermanas ya ___ de vacaciones. (volver)','han vuelto','han volvido','han vueltas','ha vuelto','Volver → vuelto; con haber, el participio no cambia de género ni número.'],
+['¿Cuál es el participio correcto de leer?','leído','leido','leyido','leédo','Leer → leído, con tilde para marcar el hiato.'],
+['Las chicas ___ tres cartas hoy. (escribir)','han escrito','han escritas','han escribido','ha escrito','Escribir → escrito; con haber, el participio es invariable.'],
+['Yo todavía no ___ los deberes ni ___ el libro. (hacer, abrir)','he hecho / he abierto','he hacido / he abierto','he hecho / he abrido','ha hecho / ha abierto','Yo → he; hacer → hecho y abrir → abierto.'],
+['¿Cuál de estas frases está correctamente construida en pretérito perfecto?','Esta semana hemos descubierto un error.','Esta semana hemos descubrido un error.','Esta semana habemos descubierto un error.','Esta semana hemos descubiertos un error.','Descubrir → descubierto; el auxiliar de nosotros es hemos y el participio es invariable.']
+],
+imperfecto: [
+['De pequeño yo ___ con mis primos. (jugar)','jugaba','jugabas','jugaban','jugabais','Jugar: yo → jugaba.'],
+['Antes tú ___ mucha fruta. (comer)','comías','comía','comían','comíais','Comer: tú → comías.'],
+['Mis abuelos ___ en un pueblo. (vivir)','vivían','vivía','vivíamos','vivíais','Vivir: ellos → vivían.'],
+['Cada domingo nosotros ___ juntos. (desayunar)','desayunábamos','desayunaban','desayunabais','desayunabas','Desayunar: nosotros → desayunábamos, con tilde.'],
+['¿Qué ___ vosotros por las tardes? (hacer)','hacíais','hacíamos','hacían','hacías','Hacer: vosotros → hacíais.'],
+['Cuando era niño, Pablo ___ muy tímido. (ser)','era','eras','eran','erais','Ser es irregular: él → era.'],
+['Antes yo ___ al colegio a pie. (ir)','iba','ibas','iban','ibais','Ir es irregular: yo → iba.'],
+['Todos los viernes nosotros ___ una película. (ver)','veíamos','víamos','veíais','veían','Ver: nosotros → veíamos, con tilde.'],
+['En aquella época ___ muchos árboles en el parque. (haber, impersonal)','había','habían','habíamos','habíais','Haber impersonal se usa en singular: había muchos árboles.'],
+['A los diez años, Ana ___ ser médica. (querer)','quería','queria','querías','querían','Querer: ella → quería; la tilde va sobre la i.'],
+['Mientras yo ___, mis hermanos ___ en el jardín. (leer, jugar)','leía / jugaban','leías / jugaban','leía / jugabais','leían / jugaba','Yo leía; mis hermanos = ellos jugaban.'],
+['Cuando vosotros ___ pequeños, ¿adónde ___ de vacaciones? (ser, ir)','erais / ibais','éramos / íbamos','eran / iban','erais / íbais','Ser → erais; ir → ibais. Ninguna de las dos formas lleva tilde.'],
+['¿En qué frase se describe el aspecto de una persona en el pasado?','Lucía llevaba gafas y tenía el pelo corto.','Lucía preparaba la cena todos los días.','Lucía estudiaba mientras sonaba la radio.','Lucía iba a la piscina cada lunes.','Llevaba gafas y tenía el pelo corto describen el aspecto físico; las otras frases expresan hábitos o simultaneidad.'],
+['¿Cuál es la frase correctamente escrita en imperfecto?','Nosotros oíamos música y reíamos mucho.','Nosotros oiamos música y reiamos mucho.','Nosotros oían música y reían mucho.','Nosotros oíais música y reíais mucho.','Oír y reír: nosotros oíamos y reíamos, con tilde en ambos casos.'],
+['De niña, Julia ___ que ___ un monstruo debajo de la cama. (creer, haber impersonal)','creía / había','creía / habían','creían / había','creías / habías','Julia = ella → creía; haber impersonal → había, siempre en singular.']
+]};
+
+</script><script>const firebaseConfig = {
+  apiKey: "AIzaSyAdBK1SDrZD3Qft6iTQwE9vDK6VTPZOViM",
+  authDomain: "me-gusta-siliciumra.firebaseapp.com",
+  databaseURL: "https://me-gusta-siliciumra-default-rtdb.europe-west1.firebasedatabase.app",
+  projectId: "me-gusta-siliciumra",
+  storageBucket: "me-gusta-siliciumra.firebasestorage.app",
+  messagingSenderId: "75421431819",
+  appId: "1:75421431819:web:b9bc7388366f6c9546ef0e"
+};
+
+'use strict';
+const root=document.getElementById('app');
+const labels={indefinido:'Pretérito indefinido',perfecto:'Pretérito perfecto',imperfecto:'Pretérito imperfecto'};
+const descriptions={indefinido:'Acciones terminadas',perfecto:'Experiencias y pasado conectado al presente',imperfecto:'Hábitos y descripciones'};
+let active=null, generation=0, syncPromise=null, lastSyncError=null; let memory={};
+const queueKey='pasados.pending.v1';
+function load(){try{return {...(JSON.parse(localStorage.getItem(queueKey)||'{}')||{}),...memory}}catch{return {...memory}}}
+function store(q){memory={...q};try{localStorage.setItem(queueKey,JSON.stringify(q));return true}catch{return false}}
+function remove(id){const q=load();delete q[id];delete memory[id];store(q)}
+function id(){return globalThis.crypto?.randomUUID?.()||`${Date.now()}-${Math.random().toString(36).slice(2)}`}
+function shuffle(xs){const a=[...xs];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function positions(){// Every position occurs 3 or 4 times; avoid equal neighbors and repetitive alternating patterns.
+ const bag=[0,0,0,1,1,1,2,2,2,3,3,3,...shuffle([0,1,2,3]).slice(0,3)];
+ for(let t=0;t<10000;t++){const a=shuffle(bag);if(a.every((x,i)=>i===0||x!==a[i-1])&&a.every((x,i)=>i<3||!(x===a[i-2]&&a[i-1]===a[i-3]))&&a.every((x,i)=>i<7||a.slice(i-7,i-3).join('')!==a.slice(i-3,i+1).join('')))return a}
+ return [0,2,1,3,1,0,3,2,0,1,2,3,0,2,1];
+}
+function makeQuestions(k){const pos=positions();return QUIZ[k].map((q,i)=>{const a=shuffle(q.slice(2,5));a.splice(pos[i],0,q[1]);return {prompt:q[0],choices:a,correct:pos[i],explain:q[5]}})}
+function element(tag,cls,txt){const el=document.createElement(tag);if(cls)el.className=cls;if(txt!==undefined)el.textContent=txt;return el}
+function button(text,cls,fn){const b=element('button',cls,text);b.type='button';b.addEventListener('click',fn);return b}
+function reset(){root.replaceChildren();window.scrollTo({top:0,behavior:'instant'})}
+function menu(){generation++;active=null;reset();root.append(element('h2','','Elige tu reto'),element('p','muted','15 preguntas por tiempo verbal. Una sola respuesta correcta.'));const m=element('div','menu');m.style.marginTop='20px';Object.keys(labels).forEach((k,i)=>{const b=button('','level',()=>start(k));const n=element('span','num',`0${i+1}`),g=element('span','grow');g.append(element('strong','',labels[k]),element('small','',descriptions[k]+' · 15 preguntas'));b.append(n,g,element('span','arrow','›'));m.append(b)});root.append(m);const q=load();if(Object.keys(q).length){const s=element('div','status','');const msg=element('p','','Hay resultados pendientes de sincronizar.');const retry=button('Reintentar envío','secondary',async()=>{retry.disabled=true;msg.textContent='Guardando resultados…';await flush();retry.disabled=false;if(!Object.keys(load()).length){msg.textContent='✓ Resultados guardados en Firebase.';retry.hidden=true;}else{msg.textContent='Resultados pendientes. '+diagnostic(lastSyncError);}});s.append(msg,retry);root.append(s);retry.click();}}
+function start(k){active={k,questions:makeQuestions(k),index:0,answers:[],attempt:id(),token:++generation};question()}
+function question(){const a=active,q=a.questions[a.index];reset();const meta=element('div','row');meta.append(element('span','eyebrow',labels[a.k]),element('span','muted',`${a.index+1} / 15`));root.append(meta);const p=element('div','progress');const bar=element('div');bar.style.width=`${a.index/15*100}%`;p.append(bar);root.append(p,element('div','muted',a.index<5?'Nivel 1 · Básico':a.index<10?'Nivel 2 · Intermedio':'Nivel 3 · Avanzado'));const title=element('h2','q',q.prompt);title.style.marginTop='12px';root.append(title);const opts=element('div','options');const buttons=q.choices.map((v,i)=>{const b=button('','opt',()=>choose(i));b.append(element('span','letter','ABCD'[i]),element('span','',v));opts.append(b);return b});root.append(opts);const feed=element('div','feedback');feed.hidden=true;feed.setAttribute('role','status');root.append(feed);const actions=element('div','actions');const back=button('Salir','secondary',()=>{if(confirm('¿Salir de este reto? No se guardará el intento incompleto.'))menu()});const next=button(a.index===14?'Ver resultado':'Siguiente →','primary',()=>{if(a.answers.length!==a.index+1)return;if(a.index===14)finish();else{a.index++;question()}});next.disabled=true;actions.append(back,next);root.append(actions);
+ function choose(i){if(a.answers.length!==a.index)return;a.answers.push(i);buttons.forEach((b,j)=>{b.disabled=true;if(j===q.correct)b.classList.add('right');else if(j===i)b.classList.add('wrong')});feed.hidden=false;feed.append(element('strong','',i===q.correct?'¡Muy bien!':'¡Sigue así! La respuesta correcta es '+q.choices[q.correct]+'.'),element('p','',q.explain));bar.style.width=`${(a.index+1)/15*100}%`;next.disabled=false;next.focus({preventScroll:true})}}
+function encouragement(p){if(p===100)return '¡Impresionante! Dominas este tiempo verbal. ¡Enhorabuena!';if(p>=80)return '¡Muy buen trabajo! Vas por muy buen camino. Sigue practicando los pequeños detalles.';if(p>=60)return '¡Bien hecho! Ya tienes una buena base. Repasa los errores y verás cómo mejoras.';if(p>=40)return '¡Buen esfuerzo! Cada pregunta te ayuda a aprender. Con un poco de práctica, avanzarás mucho.';return 'Necesitas practicar un poco más, pero ¡tú puedes! Cada intento es un paso adelante. No te rindas.'}
+function finish(){const a=active;if(a.finished)return;a.finished=true;const score=a.answers.filter((x,i)=>x===a.questions[i].correct).length;const percent=Math.round(score/15*100);const item={tense:a.k,score,total:15,finishedAt:Date.now()};const q=load();q[a.attempt]=item;const durable=store(q);reset();root.append(element('div','eyebrow',labels[a.k]),element('h2','','¡Reto completado!'));const s=element('div','score');s.append(element('strong','',`${percent}%`),element('span','',`${score} de 15 respuestas correctas`));root.append(s,element('p','',encouragement(percent)));const status=element('div','status','Guardando resultado anónimo…');status.setAttribute('role','status');root.append(status);const sync=button('Reintentar envío','secondary',send);sync.hidden=true;sync.style.marginTop='10px';root.append(sync);const rev=element('div','review');const d=element('details');d.append(element('summary','','Revisar las respuestas'));const list=element('ol');a.questions.forEach((q,i)=>{const li=element('li');li.append(element('strong','',q.prompt),element('p','',`Tu respuesta: ${q.choices[a.answers[i]]}${a.answers[i]===q.correct?' ✓':' · Correcta: '+q.choices[q.correct]}`),element('p','muted',q.explain));list.append(li)});d.append(list);rev.append(d);root.append(rev);const actions=element('div','actions');actions.append(button('Volver a los retos','secondary',menu),button('Repetir reto','primary',()=>start(a.k)));root.append(actions);send();
+ async function send(){sync.hidden=true;status.textContent='Guardando resultado anónimo…';await flush();if(generation!==a.token)return;if(!load()[a.attempt]){status.textContent='✓ Resultado guardado de forma anónima en Firebase.'}else{status.textContent=durable?'No se ha podido enviar todavía. Tu resultado está pendiente en este dispositivo.':'No se ha podido enviar. No cierres esta página: el almacenamiento local no está disponible.';status.textContent+=' '+diagnostic(lastSyncError);sync.hidden=false}}}
+
+function diagnostic(e){return e ? 'Diagnóstico: '+(e.phase||'sincronización')+' · '+(e.code||e.message||'error desconocido') : 'Vuelve a intentarlo.';}
+let servicesPromise=null;
+function timed(p,ms,phase){let t;return Promise.race([p,new Promise((_,reject)=>{t=setTimeout(()=>reject(Object.assign(new Error('timeout'),{phase})),ms)})]).finally(()=>clearTimeout(t));}
+async function phase(name,fn){try{return await fn()}catch(e){if(!e.phase)e.phase=name;throw e;}}
+async function services(){if(!servicesPromise)servicesPromise=(async()=>{
+ const base='https://www.gstatic.com/firebasejs/10.14.1/';
+ const [a,b,c]=await phase('bibliotecas Firebase',()=>timed(Promise.all([import(base+'firebase-app.js'),import(base+'firebase-auth.js'),import(base+'firebase-database.js')]),15000,'bibliotecas Firebase'));
+ const f=a.initializeApp(firebaseConfig,'pasados-student');
+ const auth=b.getAuth(f),db=c.getDatabase(f);
+ await phase('inicio de sesión',()=>timed(auth.authStateReady(),15000,'inicio de sesión'));
+ return {auth,db,b,c};
+ })().catch(e=>{servicesPromise=null;throw e});return servicesPromise;}
+async function saveResults(queue,onSaved){
+ const {auth,db,b,c}=await services();
+ const user=await phase('acceso anónimo',async()=>auth.currentUser?.isAnonymous?auth.currentUser:(await timed(b.signInAnonymously(auth),15000,'acceso anónimo')).user);
+ if(!user.isAnonymous)throw Object.assign(new Error('anonymous-session-required'),{phase:'acceso anónimo'});
+ for(const [id,value] of Object.entries(queue)){
+  const r=c.ref(db,`pasadosQuizV1/${user.uid}/${id}`);
+  try{await phase('escritura en la base de datos',()=>timed(c.set(r,{...value,savedAt:c.serverTimestamp()}),15000,'escritura en la base de datos'));onSaved(id);}
+  catch(e){
+   // Only a successful server response, never a local SDK cache, can confirm an earlier attempt.
+   try{
+    const token=await timed(user.getIdToken(),5000,'verificación');
+    const url=new URL(`${firebaseConfig.databaseURL}/pasadosQuizV1/${encodeURIComponent(user.uid)}/${encodeURIComponent(id)}.json`);url.searchParams.set('auth',token);
+    const controller=new AbortController();let timer=setTimeout(()=>controller.abort(),5000);
+    try{const response=await fetch(url,{cache:'no-store',signal:controller.signal});if(response.ok){const v=await response.json();if(v&&v.tense===value.tense&&v.score===value.score&&v.total===value.total&&v.finishedAt===value.finishedAt&&Number.isFinite(v.savedAt)){onSaved(id);continue;}}}finally{clearTimeout(timer);}
+   }catch{}
+   throw e;
+  }
+ }
+}
+function flush(){if(syncPromise)return syncPromise;lastSyncError=null;syncPromise=Promise.resolve().then(async()=>{const q=load();if(Object.keys(q).length)await saveResults(q,remove)}).catch(e=>{lastSyncError=e;console.warn('Sincronización pendiente:',diagnostic(e))}).finally(()=>{syncPromise=null;});return syncPromise;}
+window.addEventListener('online',()=>flush());menu();
+</script></body></html>
