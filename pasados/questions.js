@@ -1,0 +1,53 @@
+// Format: [prompt, correct answer, 3 distractors, explanation]. Order = difficulty.
+window.QUIZ = {
+indefinido: [
+['Ayer yo ___ con mi profesora. (hablar)','hablé','habló','hablaste','hablaron','Hablar es regular: yo → hablé.'],
+['El lunes Marta ___ una ensalada. (comer)','comió','comí','comiste','comieron','Comer: tercera persona singular → comió.'],
+['El año pasado nosotros ___ en Valencia. (vivir)','vivimos','vivieron','vivisteis','viviste','Vivir: nosotros → vivimos.'],
+['¿Dónde ___ tú las llaves ayer? (dejar)','dejaste','dejé','dejó','dejasteis','Dejar: tú → dejaste.'],
+['Los chicos ___ el partido anoche. (ganar)','ganaron','ganó','ganasteis','ganamos','Ganar: ellos → ganaron.'],
+['El sábado pasado yo ___ al cine. (ir)','fui','fue','fuiste','fuimos','Ir y ser tienen las mismas formas: yo fui.'],
+['¿Qué ___ vosotros ayer por la tarde? (hacer)','hicisteis','hicieron','hizo','hicimos','Hacer: vosotros → hicisteis; el radical es hic-.'],
+['Ana no ___ venir a la fiesta. (poder)','pudo','pude','podió','pudiste','Poder: radical pud-; ella → pudo, sin tilde.'],
+['El camarero nos ___ la cuenta. (traer)','trajo','trajó','traió','traje','Traer: radical traj-; él → trajo, sin tilde.'],
+['Ayer yo ___ a las nueve. (empezar)','empecé','empezé','empezó','empecó','Empezar: z cambia a c delante de é en la primera persona singular.'],
+['Los invitados ___ muy tarde. (venir)','vinieron','venieron','vinió','vinisteis','Venir: radical vin-; ellos → vinieron.'],
+['Yo no ___ la respuesta hasta ayer. (saber)','supe','supo','sabí','supiste','Saber: radical sup-; yo → supe.'],
+['Los niños ___ ocho horas anoche. (dormir)','durmieron','dormieron','durmió','dormisteis','Dormir cambia o → u en las terceras personas del indefinido.'],
+['Mis amigos me ___ toda la verdad. (decir)','dijeron','dijieron','dijisteis','dició','Decir: radical dij-; la tercera persona plural termina en -eron, no -ieron.'],
+['¿Cuál es la frase correctamente conjugada en indefinido para yo?','Ayer busqué el móvil y lo encontré.','Ayer buscé el móvil y lo encontré.','Ayer busqué el móvil y lo encontrió.','Ayer buscó el móvil y lo encontré.','Buscar: c → qu delante de é; encontrar: yo encontré. En la última opción, buscó no concuerda con yo.']
+],
+perfecto: [
+['Hoy yo ___ mucho. (trabajar)','he trabajado','ha trabajado','has trabajado','hemos trabajado','Yo → he + participio trabajado.'],
+['Esta mañana Ana ___ una manzana. (comer)','ha comido','han comido','he comido','has comido','Ana = ella: ha + comido.'],
+['¿___ tú en Madrid alguna vez? (vivir)','Has vivido','Ha vivido','He vivido','Habéis vivido','Tú → has; vivir → vivido.'],
+['Esta semana nosotros ___ mucho. (estudiar)','hemos estudiado','habéis estudiado','han estudiado','he estudiado','Nosotros → hemos + estudiado.'],
+['Mis amigas ya ___ la cena. (preparar)','han preparado','ha preparado','hemos preparado','habéis preparado','Ellas → han + preparado.'],
+['¿Qué ___ vosotros hoy? (hacer)','habéis hecho','habéis hacido','hemos hecho','han hecho','Vosotros → habéis; hacer tiene el participio irregular hecho.'],
+['Nunca ___ esa película. (ver, yo)','he visto','he veído','he vido','ha visto','Ver → visto; yo → he.'],
+['Todavía no ___ la puerta. (abrir, nosotros)','hemos abierto','hemos abrido','han abierto','habéis abierto','Abrir → abierto; nosotros → hemos.'],
+['¿Qué te ___ tus padres? (decir)','han dicho','han decido','ha dicho','han dicido','Tus padres = ellos; decir → dicho.'],
+['¿Dónde ___ tú las llaves? (poner)','has puesto','has ponido','ha puesto','has posido','Poner → puesto; tú → has.'],
+['Mis hermanas ya ___ de vacaciones. (volver)','han vuelto','han volvido','han vueltas','ha vuelto','Volver → vuelto; con haber, el participio no cambia de género ni número.'],
+['¿Cuál es el participio correcto de leer?','leído','leido','leyido','leédo','Leer → leído, con tilde para marcar el hiato.'],
+['Las chicas ___ tres cartas hoy. (escribir)','han escrito','han escritas','han escribido','ha escrito','Escribir → escrito; con haber, el participio es invariable.'],
+['Yo todavía no ___ los deberes ni ___ el libro. (hacer, abrir)','he hecho / he abierto','he hacido / he abierto','he hecho / he abrido','ha hecho / ha abierto','Yo → he; hacer → hecho y abrir → abierto.'],
+['¿Cuál de estas frases está correctamente construida en pretérito perfecto?','Esta semana hemos descubierto un error.','Esta semana hemos descubrido un error.','Esta semana habemos descubierto un error.','Esta semana hemos descubiertos un error.','Descubrir → descubierto; el auxiliar de nosotros es hemos y el participio es invariable.']
+],
+imperfecto: [
+['De pequeño yo ___ con mis primos. (jugar)','jugaba','jugabas','jugaban','jugabais','Jugar: yo → jugaba.'],
+['Antes tú ___ mucha fruta. (comer)','comías','comía','comían','comíais','Comer: tú → comías.'],
+['Mis abuelos ___ en un pueblo. (vivir)','vivían','vivía','vivíamos','vivíais','Vivir: ellos → vivían.'],
+['Cada domingo nosotros ___ juntos. (desayunar)','desayunábamos','desayunaban','desayunabais','desayunabas','Desayunar: nosotros → desayunábamos, con tilde.'],
+['¿Qué ___ vosotros por las tardes? (hacer)','hacíais','hacíamos','hacían','hacías','Hacer: vosotros → hacíais.'],
+['Cuando era niño, Pablo ___ muy tímido. (ser)','era','eras','eran','erais','Ser es irregular: él → era.'],
+['Antes yo ___ al colegio a pie. (ir)','iba','ibas','iban','ibais','Ir es irregular: yo → iba.'],
+['Todos los viernes nosotros ___ una película. (ver)','veíamos','víamos','veíais','veían','Ver: nosotros → veíamos, con tilde.'],
+['En aquella época ___ muchos árboles en el parque. (haber, impersonal)','había','habían','habíamos','habíais','Haber impersonal se usa en singular: había muchos árboles.'],
+['A los diez años, Ana ___ ser médica. (querer)','quería','queria','querías','querían','Querer: ella → quería; la tilde va sobre la i.'],
+['Mientras yo ___, mis hermanos ___ en el jardín. (leer, jugar)','leía / jugaban','leías / jugaban','leía / jugabais','leían / jugaba','Yo leía; mis hermanos = ellos jugaban.'],
+['Cuando vosotros ___ pequeños, ¿adónde ___ de vacaciones? (ser, ir)','erais / ibais','éramos / íbamos','eran / iban','erais / íbais','Ser → erais; ir → ibais. Ninguna de las dos formas lleva tilde.'],
+['¿En qué frase se describe el aspecto de una persona en el pasado?','Lucía llevaba gafas y tenía el pelo corto.','Lucía preparaba la cena todos los días.','Lucía estudiaba mientras sonaba la radio.','Lucía iba a la piscina cada lunes.','Llevaba gafas y tenía el pelo corto describen el aspecto físico; las otras frases expresan hábitos o simultaneidad.'],
+['¿Cuál es la frase correctamente escrita en imperfecto?','Nosotros oíamos música y reíamos mucho.','Nosotros oiamos música y reiamos mucho.','Nosotros oían música y reían mucho.','Nosotros oíais música y reíais mucho.','Oír y reír: nosotros oíamos y reíamos, con tilde en ambos casos.'],
+['De niña, Julia ___ que ___ un monstruo debajo de la cama. (creer, haber impersonal)','creía / había','creía / habían','creían / había','creías / habías','Julia = ella → creía; haber impersonal → había, siempre en singular.']
+]};
